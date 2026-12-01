@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/notify-stop.sh"
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/notify-stop.sh\""
           }
         ]
       }
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/notify-permission.sh"
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/notify-permission.sh\""
           }
         ]
       }
@@ -27,7 +27,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/notify-limit.sh"
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/notify-limit.sh\""
           }
         ]
       }
