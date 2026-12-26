@@ -1,6 +1,6 @@
 {
   "name": "notify-sounds",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Plays system sounds when Claude Code finishes work, needs permission or hits a usage limit; silent while background agents still run. macOS / Linux / Windows.",
   "author": {
     "name": "AxGord",
