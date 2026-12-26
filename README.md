@@ -23,13 +23,6 @@ claude plugin marketplace add AxGord/claude-notify-sounds
 claude plugin install notify-sounds@claude-notify-sounds
 ```
 
-It is also listed in the [community marketplace](https://github.com/anthropics/claude-plugins-community), which pins a fixed commit and may serve an older version:
-
-```bash
-claude plugin marketplace add anthropics/claude-plugins-community
-claude plugin install notify-sounds@claude-community
-```
-
 ## How It Works
 
 The plugin uses Claude Code [hooks](https://code.claude.com/docs/en/hooks) to play sounds on specific events:
